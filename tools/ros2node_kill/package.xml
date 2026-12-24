@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ros2node_kill</name>
+  <version>0.1.0</version>
+  <description>ROS 2 CLI verb that sends SIGINT to an identifiable local node process.</description>
+  <maintainer email="maintainers@example.com">ROS 2 Dev Tools contributors</maintainer>
+  <license>Apache-2.0</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>ros2cli</exec_depend>
+  <exec_depend>ros2node</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
